@@ -1,0 +1,88 @@
+<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect width="820" height="340" rx="12" fill="#0f0f13"/>
+  <rect width="820" height="44" rx="12" fill="#1a1228"/>
+  <rect y="32" width="820" height="12" fill="#1a1228"/>
+  <text x="24" y="27" fill="#8888a8" font-size="11" font-weight="700" letter-spacing="1.5">IMPLEMENTATION DOCUMENTATION — LINE COUNT BY SECTION</text>
+
+  <!-- Row labels -->
+  <g fill="#8888a8" font-size="12" text-anchor="end">
+    <text x="192" y="84">Task / Planning</text>
+    <text x="192" y="122">Architecture</text>
+    <text x="192" y="160">File-by-File Detail</text>
+    <text x="192" y="198">QA Process</text>
+    <text x="192" y="236">Instructions</text>
+    <text x="192" y="274">Tradeoffs / Limitations</text>
+    <text x="192" y="305">Summary &amp; Stats</text>
+  </g>
+
+  <!-- Grid lines -->
+  <g stroke="#2a2a3a" stroke-width="1">
+    <line x1="200" y1="58"  x2="770" y2="58"/>
+    <line x1="200" y1="96"  x2="770" y2="96"/>
+    <line x1="200" y1="134" x2="770" y2="134"/>
+    <line x1="200" y1="172" x2="770" y2="172"/>
+    <line x1="200" y1="210" x2="770" y2="210"/>
+    <line x1="200" y1="248" x2="770" y2="248"/>
+    <line x1="200" y1="286" x2="770" y2="286"/>
+    <line x1="200" y1="314" x2="770" y2="314"/>
+  </g>
+
+  <!-- Scale -->
+  <g fill="#333350" font-size="10" text-anchor="middle">
+    <text x="200"  y="325">0</text>
+    <text x="387"  y="325">100</text>
+    <text x="573"  y="325">200</text>
+    <text x="760"  y="325">300 lines</text>
+  </g>
+  <line x1="200" y1="58" x2="200" y2="314" stroke="#333350" stroke-width="1"/>
+
+  <!-- Scale: 300 lines = 560px -->
+
+  <!-- Row 1: Task/Planning — With=55 → 103px   Without=30 → 56px -->
+  <rect x="200" y="65"  height="12" width="103" rx="2" fill="#6c47ff"/>
+  <text x="308" y="75" fill="#9b7eff" font-size="10" font-weight="700">55</text>
+  <rect x="200" y="79"  height="12" width="56"  rx="2" fill="#555570"/>
+  <text x="261" y="89" fill="#aaaacc" font-size="10" font-weight="700">30</text>
+
+  <!-- Row 2: Architecture — With=80 → 149  Without=35 → 65 -->
+  <rect x="200" y="103" height="12" width="149" rx="2" fill="#6c47ff"/>
+  <text x="354" y="113" fill="#9b7eff" font-size="10" font-weight="700">80</text>
+  <rect x="200" y="117" height="12" width="65"  rx="2" fill="#555570"/>
+  <text x="270" y="127" fill="#aaaacc" font-size="10" font-weight="700">35</text>
+
+  <!-- Row 3: File-by-File — With=300 → 560  Without=160 → 299 -->
+  <rect x="200" y="141" height="12" width="560" rx="2" fill="#6c47ff"/>
+  <text x="765" y="151" fill="#9b7eff" font-size="10" font-weight="700">300</text>
+  <rect x="200" y="155" height="12" width="299" rx="2" fill="#555570"/>
+  <text x="504" y="165" fill="#aaaacc" font-size="10" font-weight="700">160</text>
+
+  <!-- Row 4: QA — With=80 → 149  Without=NONE -->
+  <rect x="200" y="179" height="12" width="149" rx="2" fill="#6c47ff"/>
+  <text x="354" y="189" fill="#9b7eff" font-size="10" font-weight="700">80</text>
+  <rect x="200" y="193" height="12" width="10" rx="2" fill="#ef4444" opacity="0.5"/>
+  <text x="216" y="203" fill="#ef4444" font-size="11" font-weight="600">not present — this section does not exist</text>
+
+  <!-- Row 5: Instructions — With=80 → 149  Without=80 → 149 -->
+  <rect x="200" y="217" height="12" width="149" rx="2" fill="#6c47ff"/>
+  <text x="354" y="227" fill="#9b7eff" font-size="10" font-weight="700">80</text>
+  <rect x="200" y="231" height="12" width="149" rx="2" fill="#555570"/>
+  <text x="354" y="241" fill="#aaaacc" font-size="10" font-weight="700">80</text>
+
+  <!-- Row 6: Tradeoffs — With=100 → 187  Without=70 → 131 -->
+  <rect x="200" y="255" height="12" width="187" rx="2" fill="#6c47ff"/>
+  <text x="392" y="265" fill="#9b7eff" font-size="10" font-weight="700">100</text>
+  <rect x="200" y="269" height="12" width="131" rx="2" fill="#555570"/>
+  <text x="336" y="279" fill="#aaaacc" font-size="10" font-weight="700">70</text>
+
+  <!-- Row 7: Summary — With=50 → 93  Without=20 → 37 -->
+  <rect x="200" y="290" height="10" width="93"  rx="2" fill="#6c47ff"/>
+  <text x="298" y="299" fill="#9b7eff" font-size="10" font-weight="700">50</text>
+  <rect x="200" y="302" height="10" width="37"  rx="2" fill="#555570"/>
+  <text x="242" y="311" fill="#aaaacc" font-size="10" font-weight="700">20</text>
+
+  <!-- Legend -->
+  <rect x="580" y="168" width="12" height="12" rx="2" fill="#6c47ff"/>
+  <text x="598" y="178" fill="#8888a8" font-size="12">With Neo MCP — 833 lines</text>
+  <rect x="580" y="186" width="12" height="12" rx="2" fill="#555570"/>
+  <text x="598" y="196" fill="#8888a8" font-size="12">Without Neo MCP — 393 lines</text>
+</svg>

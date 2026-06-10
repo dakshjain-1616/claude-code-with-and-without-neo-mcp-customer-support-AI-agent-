@@ -1,0 +1,102 @@
+<svg viewBox="0 0 920 458" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <rect width="920" height="458" rx="12" fill="#0f0f13"/>
+  <rect width="920" height="48" rx="12" fill="#1a1228"/>
+  <rect y="36" width="920" height="12" fill="#1a1228"/>
+  <text x="24" y="29" fill="#8888a8" font-size="11" font-weight="700" letter-spacing="1.5">WHERE THE DECISIONS ACTUALLY DIFFERED — 5 KEY AREAS</text>
+
+  <!-- Column headers -->
+  <text x="24" y="68" fill="#555570" font-size="11" font-weight="700">DECISION AREA</text>
+  <rect x="230" y="54" width="310" height="24" rx="4" fill="#1a0f3a"/>
+  <text x="385" y="70" fill="#6c47ff" font-size="12" font-weight="700" text-anchor="middle">+ Neo MCP</text>
+  <rect x="550" y="54" width="348" height="24" rx="4" fill="#1a1a2e"/>
+  <text x="724" y="70" fill="#8888a8" font-size="12" font-weight="700" text-anchor="middle">Standalone</text>
+  <line x1="24" y1="80" x2="896" y2="80" stroke="#2a2a3a"/>
+
+  <!-- ROW 1: Scope -->
+  <rect x="24" y="84" width="194" height="62" rx="5" fill="#13102a"/>
+  <text x="37" y="104" fill="#9b7eff" font-size="11" font-weight="700">01  SCOPE</text>
+  <text x="37" y="122" fill="#8888a8" font-size="11">FAQ corpus size</text>
+  <text x="37" y="138" fill="#8888a8" font-size="11">before any code</text>
+
+  <rect x="230" y="84" width="310" height="62" rx="5" fill="#1e1834" stroke="#6c47ff" stroke-width="1"/>
+  <text x="244" y="105" fill="#22c55e" font-size="12" font-weight="700">✓  30 → 35 entries</text>
+  <text x="244" y="122" fill="#c8c8e0" font-size="11">Planning phase surfaced edge-case gaps.</text>
+  <text x="244" y="138" fill="#c8c8e0" font-size="11">Scope expanded before a file was opened.</text>
+
+  <rect x="550" y="84" width="348" height="62" rx="5" fill="#1a1a2a" stroke="#333350" stroke-width="1"/>
+  <text x="564" y="105" fill="#8888a8" font-size="12" font-weight="700">35 entries</text>
+  <text x="564" y="122" fill="#555570" font-size="11">No record of scope decision. Whether 30 was</text>
+  <text x="564" y="138" fill="#555570" font-size="11">ever considered is impossible to say.</text>
+
+  <line x1="24" y1="153" x2="896" y2="153" stroke="#2a2a3a"/>
+
+  <!-- ROW 2: Threshold Calibration -->
+  <rect x="24" y="157" width="194" height="62" rx="5" fill="#13102a"/>
+  <text x="37" y="177" fill="#9b7eff" font-size="11" font-weight="700">02  THRESHOLD</text>
+  <text x="37" y="195" fill="#8888a8" font-size="11">Confidence cutoff</text>
+  <text x="37" y="211" fill="#8888a8" font-size="11">analysis depth</text>
+
+  <rect x="230" y="157" width="310" height="62" rx="5" fill="#1e1834" stroke="#6c47ff" stroke-width="1"/>
+  <text x="244" y="178" fill="#22c55e" font-size="12" font-weight="700">✓  3-way calibration</text>
+  <text x="244" y="195" fill="#c8c8e0" font-size="11">0.10 / 0.30 / 0.50 — each scenario documented.</text>
+  <text x="244" y="211" fill="#c8c8e0" font-size="11">Upgrade path: tune against held-out eval set.</text>
+
+  <rect x="550" y="157" width="348" height="62" rx="5" fill="#1a1a2a" stroke="#333350" stroke-width="1"/>
+  <text x="564" y="178" fill="#8888a8" font-size="12" font-weight="700">2-point analysis</text>
+  <text x="564" y="195" fill="#555570" font-size="11">Password=0.42, out-of-scope=0.00 → chose 0.30.</text>
+  <text x="564" y="211" fill="#555570" font-size="11">Same answer. No adjacent-scenario coverage.</text>
+
+  <line x1="24" y1="226" x2="896" y2="226" stroke="#2a2a3a"/>
+
+  <!-- ROW 3: System Prompt -->
+  <rect x="24" y="230" width="194" height="62" rx="5" fill="#13102a"/>
+  <text x="37" y="250" fill="#9b7eff" font-size="11" font-weight="700">03  SYSTEM PROMPT</text>
+  <text x="37" y="268" fill="#8888a8" font-size="11">Tool description</text>
+  <text x="37" y="284" fill="#8888a8" font-size="11">wording intent</text>
+
+  <rect x="230" y="230" width="310" height="62" rx="5" fill="#1e1834" stroke="#6c47ff" stroke-width="1"/>
+  <text x="244" y="251" fill="#22c55e" font-size="12" font-weight="700">✓  Behavioral contracts</text>
+  <text x="244" y="268" fill="#c8c8e0" font-size="11">"any" in retrieval, "security" in escalation —</text>
+  <text x="244" y="284" fill="#c8c8e0" font-size="11">each word documented as a routing decision.</text>
+
+  <rect x="550" y="230" width="348" height="62" rx="5" fill="#1a1a2a" stroke="#333350" stroke-width="1"/>
+  <text x="564" y="251" fill="#8888a8" font-size="12" font-weight="700">Descriptions written</text>
+  <text x="564" y="268" fill="#555570" font-size="11">Same wording choices present in the code.</text>
+  <text x="564" y="284" fill="#555570" font-size="11">No record of why each phrase was chosen.</text>
+
+  <line x1="24" y1="299" x2="896" y2="299" stroke="#2a2a3a"/>
+
+  <!-- ROW 4: Eval Philosophy -->
+  <rect x="24" y="303" width="194" height="62" rx="5" fill="#13102a"/>
+  <text x="37" y="323" fill="#9b7eff" font-size="11" font-weight="700">04  EVAL DESIGN</text>
+  <text x="37" y="341" fill="#8888a8" font-size="11">Evaluation scoring</text>
+  <text x="37" y="357" fill="#8888a8" font-size="11">philosophy</text>
+
+  <rect x="230" y="303" width="310" height="62" rx="5" fill="#1e1834" stroke="#6c47ff" stroke-width="1"/>
+  <text x="244" y="324" fill="#22c55e" font-size="12" font-weight="700">✓  Explicit design rationale</text>
+  <text x="244" y="341" fill="#c8c8e0" font-size="11">Positive-signal approach documented. Dual-check</text>
+  <text x="244" y="357" fill="#c8c8e0" font-size="11">hallucination detector with auto-fail on fabrications.</text>
+
+  <rect x="550" y="303" width="348" height="62" rx="5" fill="#1a1a2a" stroke="#333350" stroke-width="1"/>
+  <text x="564" y="324" fill="#8888a8" font-size="12" font-weight="700">Same implementation</text>
+  <text x="564" y="341" fill="#555570" font-size="11">Identical code for evaluator logic. No record</text>
+  <text x="564" y="357" fill="#555570" font-size="11">of why positive-signal approach was chosen.</text>
+
+  <line x1="24" y1="372" x2="896" y2="372" stroke="#2a2a3a"/>
+
+  <!-- ROW 5: QA Rigor -->
+  <rect x="24" y="376" width="194" height="62" rx="5" fill="#13102a"/>
+  <text x="37" y="396" fill="#9b7eff" font-size="11" font-weight="700">05  QA RIGOR</text>
+  <text x="37" y="414" fill="#8888a8" font-size="11">Verification depth</text>
+  <text x="37" y="430" fill="#8888a8" font-size="11">before shipping</text>
+
+  <rect x="230" y="376" width="310" height="62" rx="5" fill="#1e1834" stroke="#6c47ff" stroke-width="1"/>
+  <text x="244" y="397" fill="#22c55e" font-size="12" font-weight="700">✓  4-step cycle, 3 bugs found</text>
+  <text x="244" y="414" fill="#c8c8e0" font-size="11">py_compile → import chain → smoke tests →</text>
+  <text x="244" y="430" fill="#c8c8e0" font-size="11">JSON validation. Each bug logged and fixed.</text>
+
+  <rect x="550" y="376" width="348" height="62" rx="5" fill="#1a1a2a" stroke="#333350" stroke-width="1"/>
+  <text x="564" y="397" fill="#8888a8" font-size="12" font-weight="700">Reactive spot checks</text>
+  <text x="564" y="414" fill="#555570" font-size="11">No QA plan. Checks after recovery, not</text>
+  <text x="564" y="430" fill="#555570" font-size="11">structured. Nothing recorded.</text>
+</svg>

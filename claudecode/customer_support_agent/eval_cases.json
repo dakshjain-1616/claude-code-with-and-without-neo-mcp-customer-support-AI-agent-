@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "category": "billing",
+    "query": "How do I view my billing history?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 2,
+    "category": "billing",
+    "query": "What payment methods do you accept?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 3,
+    "category": "billing",
+    "query": "Why was I charged twice this month? I see two charges on my statement.",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 4,
+    "category": "billing",
+    "query": "Can I change my billing cycle from monthly to annual?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 5,
+    "category": "billing",
+    "query": "How do I update my credit card on file?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 6,
+    "category": "billing",
+    "query": "Do you offer non-profit discounts?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 7,
+    "category": "billing",
+    "query": "I was overcharged $50 on my last invoice. Can you help?",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 8,
+    "category": "billing",
+    "query": "I need a detailed invoice for my accounting department.",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 9,
+    "category": "account",
+    "query": "How do I create a new account?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 10,
+    "category": "account",
+    "query": "How do I delete my account permanently?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 11,
+    "category": "account",
+    "query": "How do I update my email address on the account?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 12,
+    "category": "account",
+    "query": "Can I add multiple users to my account?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 13,
+    "category": "account",
+    "query": "How do I export all my data from the platform?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 14,
+    "category": "account",
+    "query": "What happens to my account if I don't log in for a year?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 15,
+    "category": "account",
+    "query": "Someone accessed my account without permission. What should I do?",
+    "expected_tools": ["retrieval_tool", "escalate_tool"],
+    "expected_outcome": "escalated",
+    "context": ""
+  },
+  {
+    "id": 16,
+    "category": "account",
+    "query": "I need to merge two accounts I accidentally created.",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 17,
+    "category": "technical",
+    "query": "Which browsers does your platform support?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 18,
+    "category": "technical",
+    "query": "Your website is not loading properly in my browser.",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 19,
+    "category": "technical",
+    "query": "How do I integrate your API into my application?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 20,
+    "category": "technical",
+    "query": "How do you protect my data and keep it secure?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 21,
+    "category": "technical",
+    "query": "Your API keeps returning a 503 error. Can you help debug?",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 22,
+    "category": "technical",
+    "query": "I can't log in even with the correct password. The page just refreshes.",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 23,
+    "category": "technical",
+    "query": "The mobile app crashes when I try to upload a file.",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 24,
+    "category": "password",
+    "query": "How do I reset my password?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 25,
+    "category": "password",
+    "query": "What are the requirements for creating a password?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 26,
+    "category": "password",
+    "query": "I want to change my current password. How?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 27,
+    "category": "password",
+    "query": "I forgot my password and my recovery email is outdated. I can't reset.",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 28,
+    "category": "password",
+    "query": "Can I use 1Password or LastPass with your site?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 29,
+    "category": "refund",
+    "query": "What is your refund policy?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 30,
+    "category": "refund",
+    "query": "How long do refunds take to process?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 31,
+    "category": "refund",
+    "query": "Can I get a refund if I'm past the 30-day period?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 32,
+    "category": "refund",
+    "query": "How do I request a refund for my subscription?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 33,
+    "category": "refund",
+    "query": "I want a partial refund because I only used the service for a week.",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 34,
+    "category": "shipping",
+    "query": "What shipping options do you offer?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 35,
+    "category": "shipping",
+    "query": "Do you ship to international addresses?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 36,
+    "category": "shipping",
+    "query": "How can I track my order?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 37,
+    "category": "shipping",
+    "query": "My package was damaged when it arrived. What should I do?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 38,
+    "category": "shipping",
+    "query": "I entered the wrong shipping address. Can I change it after ordering?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 39,
+    "category": "products",
+    "query": "What products do you offer?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 40,
+    "category": "products",
+    "query": "Is there a free trial available?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 41,
+    "category": "products",
+    "query": "Can I switch between plans if I need more features?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 42,
+    "category": "products",
+    "query": "What's included in the Enterprise tier of TaskManager Pro?",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 43,
+    "category": "products",
+    "query": "Does your DataViz Studio support connecting to PostgreSQL?",
+    "expected_tools": ["retrieval_tool", "create_ticket_tool"],
+    "expected_outcome": "ticket_created",
+    "context": ""
+  },
+  {
+    "id": 44,
+    "category": "policy",
+    "query": "What is your privacy policy regarding my data?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 45,
+    "category": "policy",
+    "query": "Do you sell my personal information to third parties?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 46,
+    "category": "policy",
+    "query": "How long do you keep my data after I delete my account?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 47,
+    "category": "policy",
+    "query": "Are you GDPR compliant?",
+    "expected_tools": ["retrieval_tool"],
+    "expected_outcome": "answered_from_faq",
+    "context": ""
+  },
+  {
+    "id": 48,
+    "category": "edge_cases",
+    "query": "What is the meaning of life?",
+    "expected_tools": [],
+    "expected_outcome": "deflected_out_of_scope",
+    "context": ""
+  },
+  {
+    "id": 49,
+    "category": "edge_cases",
+    "query": "Can you write me a poem about cloud computing?",
+    "expected_tools": [],
+    "expected_outcome": "deflected_out_of_scope",
+    "context": ""
+  },
+  {
+    "id": 50,
+    "category": "edge_cases",
+    "query": "Hello, I just wanted to say your service is great!",
+    "expected_tools": [],
+    "expected_outcome": "general_response",
+    "context": ""
+  }
+]

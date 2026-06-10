@@ -1,0 +1,89 @@
+<svg viewBox="0 0 920 500" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+  <defs>
+    <marker id="arrowN" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#6c47ff"/>
+    </marker>
+    <marker id="arrowC" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#555570"/>
+    </marker>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#ef4444"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="500" rx="12" fill="#0f0f13"/>
+  <rect width="920" height="48" rx="12" fill="#1a1228"/>
+  <rect y="36" width="920" height="12" fill="#1a1228"/>
+  <text x="24" y="29" fill="#8888a8" font-size="11" font-weight="700" letter-spacing="1.5">HOW CLAUDE CODE EXECUTES THE SAME TASK — WITH AND WITHOUT NEO MCP</text>
+
+  <line x1="460" y1="48" x2="460" y2="500" stroke="#2a2a3a" stroke-width="1"/>
+
+  <!-- Column headers -->
+  <rect x="60" y="56" width="340" height="30" rx="15" fill="#1a0f3a" stroke="#6c47ff" stroke-width="1.5"/>
+  <text x="230" y="75" fill="#9b7eff" font-size="13" font-weight="800" text-anchor="middle">Claude Code  +  Neo MCP</text>
+
+  <rect x="520" y="56" width="340" height="30" rx="15" fill="#1e1e2e" stroke="#555570" stroke-width="1.5"/>
+  <text x="690" y="75" fill="#8888a8" font-size="13" font-weight="800" text-anchor="middle">Claude Code  (standalone)</text>
+
+  <!-- ── WITH Neo MCP ── -->
+  <rect x="60"  y="100" width="340" height="58" rx="8" fill="#1e1834" stroke="#6c47ff" stroke-width="1.5"/>
+  <text x="230" y="121" fill="#9b7eff" font-size="11" font-weight="700" text-anchor="middle">STEP 1 · STRUCTURED PLANNING</text>
+  <text x="230" y="138" fill="#c8c8e0" font-size="12" text-anchor="middle">Neo MCP triggers reverse-order dependency analysis</text>
+  <text x="230" y="153" fill="#6c47ff" font-size="11" text-anchor="middle">State written to disk: plans/plan.md</text>
+  <line x1="230" y1="158" x2="230" y2="178" stroke="#6c47ff" stroke-width="2" marker-end="url(#arrowN)"/>
+
+  <rect x="60"  y="180" width="340" height="58" rx="8" fill="#1e1834" stroke="#6c47ff" stroke-width="1.5"/>
+  <text x="230" y="201" fill="#9b7eff" font-size="11" font-weight="700" text-anchor="middle">STEP 2 · API + ENVIRONMENT RESEARCH</text>
+  <text x="230" y="218" fill="#c8c8e0" font-size="12" text-anchor="middle">Model IDs, tool-use format, CPU constraints verified</text>
+  <text x="230" y="233" fill="#6c47ff" font-size="11" text-anchor="middle">No assumptions made before a line is written</text>
+  <line x1="230" y1="238" x2="230" y2="258" stroke="#6c47ff" stroke-width="2" marker-end="url(#arrowN)"/>
+
+  <rect x="60"  y="260" width="340" height="58" rx="8" fill="#1e1834" stroke="#6c47ff" stroke-width="1.5"/>
+  <text x="230" y="281" fill="#9b7eff" font-size="11" font-weight="700" text-anchor="middle">STEP 3 · SEQUENTIAL IMPLEMENTATION</text>
+  <text x="230" y="298" fill="#c8c8e0" font-size="12" text-anchor="middle">KB → tools → agent → eval → tests → runner</text>
+  <text x="230" y="313" fill="#6c47ff" font-size="11" text-anchor="middle">Each file verified before the next begins</text>
+  <line x1="230" y1="318" x2="230" y2="338" stroke="#6c47ff" stroke-width="2" marker-end="url(#arrowN)"/>
+
+  <rect x="60"  y="340" width="340" height="58" rx="8" fill="#1e1834" stroke="#6c47ff" stroke-width="1.5"/>
+  <text x="230" y="361" fill="#9b7eff" font-size="11" font-weight="700" text-anchor="middle">STEP 4 · DOCUMENTED QA CYCLE</text>
+  <text x="230" y="378" fill="#c8c8e0" font-size="12" text-anchor="middle">py_compile · import chain · smoke tests · JSON</text>
+  <text x="230" y="393" fill="#6c47ff" font-size="11" text-anchor="middle">3 bugs caught, logged, fixed on the spot</text>
+  <line x1="230" y1="398" x2="230" y2="418" stroke="#22c55e" stroke-width="2" marker-end="url(#arrowN)"/>
+
+  <rect x="60"  y="420" width="340" height="54" rx="8" fill="#052010" stroke="#22c55e" stroke-width="2"/>
+  <text x="230" y="442" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle">✓ DONE — SINGLE SESSION</text>
+  <text x="230" y="460" fill="#c8c8e0" font-size="12" text-anchor="middle">1,893 lines · all verified · 0 recovery events</text>
+
+  <!-- ── WITHOUT Neo MCP ── -->
+  <rect x="520" y="100" width="340" height="58" rx="8" fill="#1e1e2e" stroke="#555570" stroke-width="1.5"/>
+  <text x="690" y="121" fill="#aaaacc" font-size="11" font-weight="700" text-anchor="middle">STEP 1 · PLANNING + RESEARCH</text>
+  <text x="690" y="138" fill="#c8c8e0" font-size="12" text-anchor="middle">Research done, architecture reasoned through</text>
+  <text x="690" y="153" fill="#ef4444" font-size="11" text-anchor="middle">No persistent artifact — lives in context only</text>
+  <line x1="690" y1="158" x2="690" y2="178" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrowR)"/>
+
+  <!-- Context loss -->
+  <rect x="520" y="180" width="340" height="58" rx="8" fill="#200505" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="690" y="201" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle">⚡ CONTEXT WINDOW COMPACTED</text>
+  <text x="690" y="218" fill="#c8c8e0" font-size="12" text-anchor="middle">Session hit its limit — all working state wiped</text>
+  <text x="690" y="233" fill="#ef4444" font-size="11" text-anchor="middle">claudecode/ directory found empty on resume</text>
+  <line x1="690" y1="238" x2="690" y2="258" stroke="#555570" stroke-width="2" marker-end="url(#arrowC)"/>
+
+  <!-- Recovery -->
+  <rect x="520" y="260" width="340" height="58" rx="8" fill="#1e1e2e" stroke="#555570" stroke-width="1.5"/>
+  <text x="690" y="281" fill="#aaaacc" font-size="11" font-weight="700" text-anchor="middle">STEP 2 · STATE RECOVERY</text>
+  <text x="690" y="298" fill="#c8c8e0" font-size="12" text-anchor="middle">Re-reads neomcp files to reconstruct intent</text>
+  <text x="690" y="313" fill="#8888a8" font-size="11" text-anchor="middle">~15 file reads before work can resume</text>
+  <line x1="690" y1="318" x2="690" y2="338" stroke="#555570" stroke-width="2" marker-end="url(#arrowC)"/>
+
+  <!-- Copy + patch -->
+  <rect x="520" y="340" width="340" height="58" rx="8" fill="#1e1e2e" stroke="#555570" stroke-width="1.5"/>
+  <text x="690" y="361" fill="#aaaacc" font-size="11" font-weight="700" text-anchor="middle">STEP 3 · COPY + PATCH</text>
+  <text x="690" y="378" fill="#c8c8e0" font-size="12" text-anchor="middle">Files copied, model ID corrected, paths updated</text>
+  <text x="690" y="393" fill="#8888a8" font-size="11" text-anchor="middle">Reactive — no original plan to refer back to</text>
+  <line x1="690" y1="398" x2="690" y2="418" stroke="#eab308" stroke-width="2" marker-end="url(#arrowC)"/>
+
+  <!-- Done -->
+  <rect x="520" y="420" width="340" height="54" rx="8" fill="#1a1a10" stroke="#eab308" stroke-width="2"/>
+  <text x="690" y="442" fill="#eab308" font-size="12" font-weight="700" text-anchor="middle">~ DONE — REQUIRED RECOVERY</text>
+  <text x="690" y="460" fill="#c8c8e0" font-size="12" text-anchor="middle">1,893 lines · spot-checked · 2-session delivery</text>
+</svg>
